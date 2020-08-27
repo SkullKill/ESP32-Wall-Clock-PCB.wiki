@@ -85,17 +85,17 @@ ESP32-Wall-Clock-HG3613-Retrofit-04.jpg
 
 # Web Interface
 
-ESP32-Wall-Clock-WebInterface-01.png
-![ESP32-Wall-Clock-WebInterface-01.png](images/ESP32-Wall-Clock-WebInterface-01.png)
+ESP32-Wall-Clock-WebInterface-01.jpg
+![ESP32-Wall-Clock-WebInterface-01.jpg](images/ESP32-Wall-Clock-WebInterface-01.jpg)
 
-ESP32-Wall-Clock-WebInterface-02.png
-![ESP32-Wall-Clock-WebInterface-02.png](images/ESP32-Wall-Clock-WebInterface-02.png)
+ESP32-Wall-Clock-WebInterface-02.jpg
+![ESP32-Wall-Clock-WebInterface-02.jpg](images/ESP32-Wall-Clock-WebInterface-02.jpg)
 
-ESP32-Wall-Clock-WebInterface-03.png
-![ESP32-Wall-Clock-WebInterface-03.png](images/ESP32-Wall-Clock-WebInterface-03.png)
+ESP32-Wall-Clock-WebInterface-03.jpg
+![ESP32-Wall-Clock-WebInterface-03.jpg](images/ESP32-Wall-Clock-WebInterface-03.jpg)
 
-ESP32-Wall-Clock-WebInterface-04.png
-![ESP32-Wall-Clock-WebInterface-04.png](images/ESP32-Wall-Clock-WebInterface-04.png)
+ESP32-Wall-Clock-WebInterface-04.jpg
+![ESP32-Wall-Clock-WebInterface-04.jpg](images/ESP32-Wall-Clock-WebInterface-04.jpg)
 
 
 
